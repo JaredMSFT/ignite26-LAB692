@@ -196,7 +196,7 @@ resource foundryEmbeddingDeployment 'Microsoft.CognitiveServices/accounts/deploy
 
   sku: {
     name: 'GlobalStandard'
-    capacity: 3000
+    capacity: 2000
   }
   properties: {
     model: {
